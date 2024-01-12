@@ -1,3 +1,3 @@
 Welcome to the WorldDynamics Engine wiki! WorldDynmaics Engine or WDE for short is an immersive and game changing [Towny](https://github.com/TownyAdvanced/Towny/wiki) addon, however, we see it as more of an **Essential Upgrade** to Towny servers, adding many QOL improvements and features needed for modern-based Towny servers/geopolitical servers, such as Government & Political Ideologies.
 
-WDE is, will always be, and has always been free-of-charge and open source ([under license(s)](LICENSE.md)).
+WDE is, will always be, and has always been free-of-charge and open source ([under license(s)](https://github.com/thatguycy/WorldDynamics-Engine/blob/master/LICENSE.txt)).
