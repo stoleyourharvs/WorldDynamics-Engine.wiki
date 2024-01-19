@@ -17,7 +17,7 @@ WorldDynamics Engine is an innovative Minecraft plugin designed to enhance the g
 
 ### Getting Started
 
-If you're new to WorldDynamics Engine, we recommend starting with our [🚀 Getting Started](link-to-getting-started-page) guide. It will walk you through the installation, basic configuration, and initial steps to get your dynamic world up and running.
+If you're new to WorldDynamics Engine, we recommend starting with our [🚀 Getting Started](https://github.com/thatguycy/WorldDynamics-Engine/wiki/Getting-Started) guide. It will walk you through the installation, basic configuration, and initial steps to get your dynamic world up and running.
 
 ### Contribute
 
