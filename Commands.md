@@ -24,6 +24,12 @@ These commands are used to manage the government within your nation.
 - `/wde government leave`  
   Leave your nation's government.
 
+- `/wde government addlaw "<law>"`  
+  Propose a new law for your nation.
+
+- `/wde government removelaw <id>`  
+  Propose the removal of an existing law.
+
 ## Army Commands
 
 Commands for managing your nation's army.
