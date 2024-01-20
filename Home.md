@@ -6,14 +6,6 @@ Welcome to the official Wiki for the WorldDynamics Engine! This is the central h
 
 WorldDynamics Engine is an innovative Minecraft plugin designed to enhance the geopolitical and role-playing aspects of Minecraft servers. It allows server administrators to create dynamic political landscapes, manage resources, engage in diplomacy, and shape the world with their decisions.
 
-``diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-``
-
 ### Key Features
 
 - **Custom Government Structures**: Choose from various government forms to shape your server's political structure.
